@@ -1,0 +1,175 @@
+
+
+.bank-payment-page-container {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    padding: 10px;
+    /*background-color: #fafafa;*/
+    /*background-color: #f3f3f3;*/
+    /*float: left;*/
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    /*justify-content: center;*/
+    padding-top: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid #0056b3;
+}
+
+.sidebar p{
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 5px;
+    border: 1px solid #0056b3;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 50%;
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+
+.bank-payment-page-container .sidebar #bank-pay-li{
+    background-color: #d6efff;
+    padding-left: 20px;
+}
+
+
+
+.sidebar li:hover {
+    border: 1px solid #93d6ff;
+    padding-left: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+
+.bank-payments-container {
+    margin-left: 300px;
+    margin-top: 40px;
+    padding: 50px;
+    padding-top: 20px;
+    border-radius: 12px;
+    max-width: 1000px;
+    background: #f9f9f9;
+}
+
+/* Form container aligned left */
+.bank-payments-container .form-card {
+    width: 500px;
+    margin-top: 40px;
+    margin-bottom: 80px;
+    padding: 20px 30px;
+    padding-top: 30px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.bank-payments-container .table-card {
+    padding: 20px 30px;
+    padding-top: 30px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+/* Keep form layout as is */
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.upload-form input[type="file"],
+.upload-form input[type="text"] {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.upload-form button {
+    padding: 10px 16px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.upload-form button:hover {
+    background-color: #0056b3;
+}
+
+
+
+/* Table spacing, aligned within container */
+.bank-payments-table {
+    padding: 20px 30px;
+    padding-top: 30px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    margin-bottom: 50px;
+}
+
+.action-icon {
+    cursor: pointer;
+    margin: 0 8px;
+    font-size: 18px;
+}
+
+.download {
+    color: #007bff;
+}
+
+.download:hover {
+    color: #0056b3;
+}
+
+.delete {
+    color: #dc3545;
+}
+
+.delete:hover {
+    color: #a71d2a;
+}
+
+table.display {
+    width: 100%;
+}
+
+
+
+.bank-payments-container h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #777777;
+}
+
+.bank-payments-container #download-button {
+    margin-bottom: 50px;
+    background-color: #007bff; /* Blue color */
+    color: white; /* Text color */
+    border: none; /* Remove default border */
+    border-radius: 10px; /* Rounded corners */
+    padding: 10px 20px; /* Add some padding inside the button */
+    cursor: pointer; /* Change cursor to a pointer on hover */
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}

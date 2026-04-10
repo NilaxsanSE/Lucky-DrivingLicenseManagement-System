@@ -1,0 +1,81 @@
+.medical-reports-container {
+    margin: 100px auto;
+    padding: 20px;
+    max-width: 1200px;
+}
+
+.form-card {
+    width: 500px;
+    margin-bottom: 100px;
+    padding: 30px 20px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.upload-form input[type="file"],
+.upload-form input[type="text"],
+.upload-form input[type="email"] {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.upload-form button {
+    padding: 10px 16px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.upload-form button:hover {
+    background-color: #0056b3;
+}
+
+h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.action-icon {
+    cursor: pointer;
+    margin: 0 8px;
+    font-size: 18px;
+}
+
+.download {
+    color: #007bff;
+}
+
+.download:hover {
+    color: #0056b3;
+}
+
+.delete {
+    color: #dc3545;
+}
+
+.delete:hover {
+    color: #a71d2a;
+}
+
+.verify {
+    color: #28a745;
+}
+
+.verify:hover {
+    color: #1c7e35;
+}
+
+table.display {
+    width: 100%;
+    margin-bottom: 100px;
+}
+

@@ -1,0 +1,25 @@
+.LicenceApplication{
+    width: 60%;
+    padding: 40px;
+}
+
+
+.licence-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.licence-table th,
+.licence-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.licence-table th {
+    background-color: #f4f4f4;
+}
+
+.LicenceApplication #download-button {
+    margin-top: 20px;
+}

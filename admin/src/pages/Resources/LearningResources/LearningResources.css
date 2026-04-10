@@ -1,0 +1,50 @@
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.upload-form input,
+.upload-form select,
+.upload-form button {
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.upload-form button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.upload-form button:hover {
+    background-color: #45a049;
+}
+
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #e53935;
+}
+
+.container form{
+    margin-bottom: 100px;
+}
+
+.container form input, select, textarea{
+    margin-bottom: 10px;
+}

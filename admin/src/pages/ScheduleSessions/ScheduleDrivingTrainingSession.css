@@ -1,0 +1,59 @@
+.session-container {
+    padding: 2rem;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+.session-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: start;
+    color: #333;
+}
+
+.dropdown-container {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 1rem;
+}
+
+.dropdown-label {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.dropdown-select {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+}
+
+.calendar-container {
+    background: white;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#download-button {
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+@media (min-width: 1200px) {
+    .session-container {
+        width: 80%; /* Increase width to 90% of the available space */
+        margin: 0 auto; /* Center it horizontally */
+    }
+}
+
+.rbc-event-content{
+    white-space: pre-line;
+}

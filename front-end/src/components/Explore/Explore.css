@@ -1,0 +1,280 @@
+.explore{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.explore h1{
+    color: #C7253E;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 20px;
+}
+.parabox{
+    background-color:white;
+    padding: 20px;
+    border-radius: 30px;
+    
+}
+.para-1{
+    /* max-width: 60%; */
+    color:gray;
+    text-align: center;
+    font-size: max(1vw,16px);
+    line-height: 1.8;
+
+}
+/* .servicesS{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    margin: 20px 0px;
+    overflow-x: scroll;
+} */
+
+.explore-service img{
+    width: 7.5vw;
+    min-width: 80px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+.explore-service p{
+    margin-top: 10px;
+    color: #C7253E;
+    font-size: max(1.4vw ,16px);
+
+}
+.explore hr{
+    margin: 10px 0px;
+    height: 2px;
+    background-color:red;
+    border: none;
+}
+.signs{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 20px;
+}
+.signs img{
+
+    width: 110px;
+    height: auto;
+
+}
+.card{
+    display: flex;
+    justify-content:center;
+    gap: 60px;
+    margin-top: 30px;
+   
+    
+}
+.card img{
+    width:310px;
+    height: 250px;
+    transition:0.7s ease-in-out;
+}
+.card-content1 img:hover{
+    transform: scale(1.10);
+    transition:  0.7s ease-in-out;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.card-content2 img:hover{
+    transform: scale(1.10);
+    transition: 0.7s ease-in-out;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.card-content3 img:hover{
+    transform: scale(1.10);
+    transition: 0.7s ease-in-out;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.card-content1,.card-content2,.card-content3{
+    /* background-color: #c7253d21; */
+    background-color:white;
+    padding: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2)
+    
+}
+.card-content1 h3,.card-content2 h3,.card-content3 h3{
+    color: #FABC3F;
+   text-align: center;
+   margin-top: 20px;
+   background-color: black;
+   border-radius: 15px;
+   padding: 10PX;
+}
+.card-content1 p,.card-content2 p,.card-content3 p{
+text-align: center;
+color:gray;
+margin-top: 0px;
+line-height: 1.5;
+font-size: max(0.8vw ,16px);
+padding: 10px;
+}
+.services{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Space between columns */
+  }
+  .column {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fabc3f1d;
+    background-color: white;
+  }
+  .column img{
+    width: 310px;
+    height: 200px;
+  }
+.services h3{
+    color: #FABC3F;
+    text-align: center;
+    margin-top: 20px;
+    background-color:black;
+    padding: 10PX;
+    cursor: pointer;
+    border-radius: 15px; /* Rounded corners */
+    transition: all 0.3s ease-in-out;
+    
+}
+.services h3:hover{
+  background-color: #C7253E;
+  color: white;
+  transform: translateY(-10px);
+    box-shadow: 0px 0px 10px rgba(10, 10, 10, 0.6); /* Glowing effect */
+
+  
+}
+.services p{
+    margin-top: 10px;
+    color: gray;
+    font-size: medium;
+    line-height: 1.6;
+  
+}
+.resources {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+  }
+.resorce-card{
+    background:white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 250px;
+}
+.resorce-card img{
+    width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+.resorce-card h3 {
+    margin-bottom: 10px;
+    color: #FABC3F;
+    padding: 10px;
+    background-color: black;
+    border-radius: 15px;
+  }
+  
+  .resorce-card p {
+    color:gray;
+    font-size: 14px;
+  }
+  
+  .resorce-card button{
+    background: #C7253E;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+  }
+  
+  .resorce-card button:hover {
+    background: #FABC3F;
+  }
+  
+  .resorce-card button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  }
+  .contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 40px;
+  }
+  .contactus {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.167);
+    max-width: 500px;
+    max-height: 500px;
+  }
+  .contactus input, 
+.contactus textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.contactus textarea {
+    height: 100px;
+    resize: none;
+  }
+  
+  .send-message {
+    background:#C7253E;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+  
+  .send-message:hover {
+    background:#FABC3F;
+  }
+  
+  .location {
+    flex: 1;
+    max-width: 600px;
+    
+  }
+  
+  .location iframe {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+  }

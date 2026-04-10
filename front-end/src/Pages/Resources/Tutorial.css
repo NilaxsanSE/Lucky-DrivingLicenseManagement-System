@@ -1,0 +1,148 @@
+.resources-container {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 50px;
+    padding-bottom: 20px; /* Creates space before the heading */
+}
+
+.resources-header {
+    background-color: #c7253E;
+    color: white;
+    padding: 70px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo {
+    width: 150px;
+    margin-right: 30px;
+}
+
+.header-content {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.signs-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px; /* Reduce space between heading and signs */
+    margin-bottom: 30px;
+}
+
+.resources-container h2 {
+    margin-top: 60px; /* Adjusts the spacing above the heading */
+    margin-bottom: 15px; /* Ensures spacing below */
+}
+
+.sign-card {
+    background-color: #f9f9f9;
+    padding: 10px;
+    width: 120px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.lang-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* Space between buttons */
+    margin-top: 10px;
+    margin-bottom: 15px; /* Adds space below buttons */
+}
+
+.lang {
+    background-color: #f5b7b1;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lang:hover {
+    background-color: #c7253E;
+}
+
+/* Adds spacing between buttons and 'Follow Us' text */
+.resources-header p {
+    margin-top: 10px;
+}
+
+.search-container {
+    position: absolute;
+    right: 180px; /* Move search bar to the left */
+    top: 250px; /* Adjust the top position if needed */
+    display: flex;
+    align-items: center;
+    width: 300%;
+    max-width: 400px; /* Adjust width as needed */
+  }
+  
+  .search-input {
+    width: 200%;
+    padding: 10px 15px;
+    padding-left: 40px; /* Space for the icon */
+    border: 2px solid #c7253E;
+    border-radius: 20px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .search-input:focus {
+    border-color: #c7253E;
+  }
+  
+  .search-icon {
+    position: absolute;
+  right: 10px; /* Adjust icon position */
+  font-size: 18px;
+  color: #777;
+  }
+  
+  .signs-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 symbols per row */
+    gap: 30px; /* Increase spacing between items */
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .sign-card {
+    text-align: center;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .sign-card img {
+    width: 100px; /* Increase image size */
+    height: 100px;
+    object-fit: contain;
+  }
+  
+  .sign-card p {
+    margin-top: 8px;
+    font-size: 16px; /* Make text slightly larger */
+    font-weight: bold;
+  }
+
+  .no-matching-signs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh; /* Adjust as needed */
+    font-size: 18px;
+    font-weight: bold;
+    color: #777;
+    text-align: center;
+  }
+  
+  

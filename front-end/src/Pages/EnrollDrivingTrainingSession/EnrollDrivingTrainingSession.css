@@ -1,0 +1,65 @@
+.session-container {
+    padding: 2rem;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+.session-container #download-button {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    background-color: #007bff; /* Blue color */
+    color: white; /* Text color */
+    border: none; /* Remove default border */
+    border-radius: 10px; /* Rounded corners */
+    padding: 10px 20px; /* Add some padding inside the button */
+    cursor: pointer; /* Change cursor to a pointer on hover */
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+.session-container #download-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.session-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #333;
+}
+
+.dropdown-container {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.dropdown-label {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.dropdown-select {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+}
+
+.calendar-container {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 1200px) {
+    .session-container {
+        width: 80%; /* Increase width to 90% of the available space */
+        margin: 0 auto; /* Center it horizontally */
+    }
+}

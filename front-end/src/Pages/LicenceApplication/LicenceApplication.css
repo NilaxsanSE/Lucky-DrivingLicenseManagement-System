@@ -1,0 +1,94 @@
+/* General page background */
+.LicenceApplication {
+    background-color: #f5f5f5;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Form container */
+.licence-form {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Headings */
+.licence-form h2,
+.licence-form h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form row layout */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Label styling */
+.form-row label {
+    margin-bottom: 6px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Input and select styles - Angular Material inspired */
+.form-row input[type="text"],
+.form-row select {
+    background: none;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    padding: 10px 5px;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-row input[type="text"]:focus,
+.form-row select:focus {
+    border-bottom-color: #3f51b5;
+    box-shadow: 0 1px 0 0 #3f51b5;
+}
+
+/* Disable input style */
+.form-row input[readonly] {
+    color: #888;
+}
+
+/* Button styles */
+.licence-form button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3f51b5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.licence-form button:hover {
+    background-color: #303f9f;
+}
+
+.licence-form button:last-child {
+    background-color: #bbb;
+}
+
+.licence-form button:last-child:hover {
+    background-color: #999;
+}
+
+.licence-form .form-row:last-child {
+    display: flex;
+    gap: 12px; /* Adds space between all buttons in the last row */
+}
+

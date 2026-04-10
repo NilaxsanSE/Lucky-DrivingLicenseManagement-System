@@ -1,0 +1,119 @@
+/*.profile-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+}*/
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.profile-form input,
+.profile-form select,
+.profile-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.profile-form button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.profile-form button:hover {
+    background: #0056b3;
+}
+
+.profile-page-container {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    padding: 10px;
+    /*background-color: #fafafa;*/
+    /*background-color: #f3f3f3;*/
+    /*float: left;*/
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    /*justify-content: center;*/
+    padding-top: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid #0056b3;
+}
+
+.sidebar p{
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 5px;
+    border: 1px solid #0056b3;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 50%;
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+
+.profile-page-container .sidebar #profile-li{
+    background-color: #d6efff;
+    padding-left: 20px;
+}
+
+
+
+.sidebar li:hover {
+    border: 1px solid #93d6ff;
+    padding-left: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+
+
+.profile-container {
+    max-width: 700px;
+    margin: 40px auto;
+    margin-left: 300px;
+    padding: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 100px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    flex-grow: 1;
+}
+
+.profile-container #title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}

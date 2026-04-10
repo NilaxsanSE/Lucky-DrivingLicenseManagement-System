@@ -1,0 +1,127 @@
+.HelpDesk {
+    height: 100vh;
+    overflow: hidden;
+    background-color: #dbd8d3;
+}
+
+.inner-con{
+    background-color: #dbd8d3;
+    padding: 20px;
+    height: 90%;
+}
+
+
+
+.user-item {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+    position: relative;
+    background-color: white;
+}
+
+.user-item:hover {
+    background-color: #f0f0f0;
+}
+
+.user-item.active {
+    background-color: #b3e5fc;
+}
+
+.user-item .email {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.user-item .preview {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+.user-item .time {
+    font-size: 0.7rem;
+    color: #999;
+}
+
+.unread-dot {
+    height: 15px;
+    width: 15px;
+    background-color: #25d366;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.messages-wrapper {
+    display: flex;
+    flex-direction: column;
+    background-color: #efeae2;
+}
+
+.placeholder {
+    text-align: center;
+    color: #777;
+    margin-top: 100px;
+}
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    word-break: break-word;
+    font-size: 20px;
+}
+
+.message-bubble.bubble-user {
+    align-self: flex-start;
+    background-color: #ffffff;
+}
+
+.message-bubble.bubble-admin {
+    align-self: flex-end;
+    background-color: #dcf8c6;
+}
+
+.message-bubble .meta {
+    font-size: 15px;
+    color: #666;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.tick {
+    margin-left: 5px;
+    color: #4fc3f7;
+}
+
+.app-content{
+    margin-top: -15px;
+}
+
+
+.message-input-bar {
+    height: 120px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.custom-message-input {
+    font-size: 1.2rem;
+    height: 100%;
+    padding: 10px 15px;
+}
+
+.custom-send-btn {
+    font-size: 50px;
+    width: 200px;
+    height: 100%;
+    padding: 0 25px;
+}
